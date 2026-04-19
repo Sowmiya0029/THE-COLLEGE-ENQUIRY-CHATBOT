@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <style>
+        /* Basic Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: linear-gradient(blue, red);
+        }
+
+        .container {
+            background: #fff;
+            padding: 30px 40px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            width: 300px;
+            opacity: 0;
+            transform: translateY(-20px);
+            animation: fadeIn 1s forwards;
+        }
+
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .title h1 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .form label {
+            display: block;
+            margin-bottom: 5px;
+            color: #555;
+        }
+
+        .form input {
+            width: 100%;
+            padding: 8px 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            transition: border-color 0.3s;
+        }
+
+        .form input:focus {
+            border-color: #007BFF;
+            outline: none;
+        }
+
+        .btn {
+            width: 100%;
+            padding: 10px;
+            background: #007BFF;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s, transform 0.2s;
+        }
+
+        .btn:hover {
+            background: #0056b3;
+            transform: scale(1.05);
+        }
+
+        .alert h3 {
+            color: red;
+            text-align: center;
+            margin-bottom: 15px;
+            animation: slideIn 0.5s;
+        }
+
+        .sign-up { margin-top: 15px; font-size: small; text-align: center; }
+
+        @keyframes slideIn {
+            from { transform: translateX(-100%); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="container">
+        <div class="one">
+            <div class="alert">
+                {% for message in messages %}
+                    <h3>{{ message }}</h3>
+                {% endfor %}
+            </div>
+            <div class="title">
+                <h1>Login</h1>
+            </div>
+            <div class="form">
+                <form action="{% url 'login_page' %}" method="POST">
+                    {% csrf_token %}
+    
+                    <div class="username">
+                        <label>Username</label>
+                        <input type="text" name="username">
+                    </div>
+
+                    <div class="password">
+                        <label>Password</label>
+                        <input type="password" name="password">
+                    </div>
+
+                    <div class="submit">
+                        <button class="btn" type="submit">Login</button>
+                    </div>
+                    <div class="sign-up">
+                        <p>new user? click here to <a href="{% url 'register' %}"> sign-up</a></p>
+                    </div>
+
+                    {% if form.errors %}
+                        <p style="color:red;">Invalid username or password</p>
+                    {% endif %}
+                </form>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,110 @@
+Hi	Hello! How can I help you today?
+Hello	Hi there! Do you have any questions about the college?
+Hey	Hey! How can I assist you today?
+Hey there	Hey! How can I assist you today?
+Good morning	Greetings! How may I help you?
+How many students in this college?	There is an around 2500 students
+How many students in bon secours?	There is an around 2500 students
+Good afternoon	Hello! What would you like to know about our college?
+How can I apply?	You can apply online through our official portal.
+How can I apply for bon secours college?	You can apply online through our official portal.
+What is the admission process?	Please visit our admission page and fill out the application form.
+What is the admission process in bon secours?	Please visit our admission page and fill out the application form.
+Admission process in bon secours?	Please visit our admission page and fill out the application form.
+Which documents do I need for admission?	Check our admissions office for details on eligibility and required documents.
+When is the application deadline?	Applications are processed once all necessary documents are submitted.
+Application deadline in bon secours?	Applications are processed once all necessary documents are submitted.
+What is the eligibility criteria?	Eligibility criteria depend on the course; check the official admissions page.
+Is there an online application form?	Yes, you can apply online through our admissions portal.
+Do I need to appear for an entrance test?	Some courses require an entrance test; refer to the admission guidelines.
+Can international students apply?	Yes, international students can apply; please check the international admissions page.
+How long does admission take?	The admission process typically takes 2–4 weeks after submitting all documents.
+Which courses do you offer?	We offer courses in Computer Science, Engineering, Arts, Business, and Sciences.
+What courses do you offer?	We offer courses in Computer Science, Engineering, Arts, Business, and Sciences
+What courses are in bon secours?	We offer courses in Computer Science, Engineering, Arts, Business, and Sciences
+Do you offer undergraduate programs?	Yes, we have multiple undergraduate courses across different disciplines.
+Do you offer postgraduate programs?	Yes, postgraduate programs are available in selected departments. like MSc, MBA, etc
+MCA is available in bon secours?	No ,there is BCA only available 
+What are the popular courses?	Computer Science, Business, and IT & Ai are among the most popular courses.
+Do you offer online courses?	Yes, certain courses are available online; check our website for details.
+Semester fee?	Tuition fees vary by program; undergraduate courses start from $5000 per year.
+Semester fees for BCA?	Rs:10,000 will be an starting annual fee upto 25,000. 
+How much is the tuition fee?	Tuition fees vary by program; undergraduate courses start from $5000 per year.
+Are scholarships available?	Yes, scholarships and financial aid options are available for eligible students.
+Are there installment payment options?	Yes, fees can be paid in installments; contact the finance office.
+Do hostel fees include meals?	Yes, meals are included in the hostel fee.
+Are there discounts for early admission?	Yes, early applicants may receive tuition discounts; check the admissions page.
+Are fees different for international students?	Yes, international students have separate fee structures.
+Are there annual festivals?	Fees can be paid online or via bank transfer.
+Are there hidden charges?	No, all charges are listed on the official fee schedule.
+Do you have hostels?	Hostels are available for both boys and girls with modern amenities.
+How do I apply for a hostel?	You can apply through the online accommodation portal.
+Are single rooms available?	Yes, limited single rooms are available based on availability.
+Are hostel meals included?	Meals are included in the hostel fee.
+Are hostels secure?	Yes, hostels have 24/7 security and surveillance.
+Do you have a library?	Our library has a vast collection of books, journals, and e-resources.
+What are the library timings?	The library is open Monday to Saturday from 8 AM to 8 PM.
+Are e-books available?	Yes, students can access e-books and digital resources.
+Can I borrow books?	Students can borrow books with their library membership.
+Are study rooms available?	Yes, dedicated study rooms are available for group and individual study.
+Do you have labs?	We have state-of-the-art labs for Science, Engineering, and Computer Science.
+Are lab sessions conducted regularly?	Yes, practical lab sessions are part of the curriculum.
+Is lab equipment modern?	Labs are equipped with modern instruments and devices.
+Can I book lab equipment?	Students can book lab equipment through department coordination.
+Are labs safe?	Lab safety protocols are strictly enforced.
+Do you have sports facilities?	Yes, we have football, cricket, basketball courts, and indoor games.
+Can students join sports teams?	Students can join teams and participate in inter-college tournaments.
+Do you have a gym?	Yes, a fully equipped gym is available for all students.
+Are swimming facilities available?	No, there is no swimming pool on campus.
+Do you organize sports events?	Sports events and tournaments are conducted throughout the year.
+Who are the faculty members?	Our faculty consists of experienced professors and lecturers in every department.
+Are faculty highly qualified?	Faculty members hold advanced degrees and have industry experience.
+Can I meet professors?	Yes, students can schedule meetings with professors.
+Do you have visiting faculty?	Yes, visiting faculty contribute to specialized courses.
+Do faculty mentor students?	Yes, faculty members mentor students for academic and research guidance.
+What events are organized?	Cultural, sports, and academic events are held throughout the year.
+Can I join student clubs?	Yes, students can join clubs according to their interests.
+Are workshops conducted?	Workshops, seminars, and hackathons are conducted regularly.
+Are there annual festivals?	Yes, annual festivals and competitions are organized on campus.
+Do clubs have faculty advisors?	Yes, all clubs are guided by faculty advisors.
+Are there music and dance clubs?	Yes, we have music, dance, and art clubs.
+Is college transport available? 	College provides shuttle and bus services for students and staff.
+Are there parking facilities?	Parking is available for cars and bicycles with proper permits.
+Do buses cover multiple routes?	Yes, buses cover major student residential areas.
+Are transport passes required?	Yes, students must have a valid transport pass.
+Can I park on campus?	Yes, parking permits are issued for students.
+Do you have medical facilities?	We have a health center with doctors and nurses on campus.
+Are counseling services available?	Yes, mental health and counseling services are available.
+Is emergency medical support available?	Emergency medical support is provided 24/7.
+Are regular health check-ups conducted?	Yes, health check-ups are conducted periodically.
+Is a pharmacy available on campus?	Yes, there is a pharmacy in the health center.
+Do you provide placement assistance?	Our placement cell provides career guidance, internships, and placement support.
+Are internships offered?	Yes, the college organizes internship opportunities with partner companies.
+Do you conduct recruitment drives?	Recruitment drives are organized for final-year students.
+Do you provide resume support?	Yes, resume writing workshops are available.
+Is interview preparation provided?	Yes, interview and aptitude workshops are conducted.
+Do you have an alumni network?	Our alumni network is active and supports mentoring and networking.
+Can I connect with alumni?	Students can connect with alumni through official channels.
+Are alumni events held?	Yes, alumni events and workshops are organized regularly.
+Who are famous alumni?	Famous alumni contribute to college initiatives and programs.
+Are alumni newsletters sent?	Yes, alumni newsletters provide updates and opportunities.
+When are exams conducted?	Exams are scheduled according to the academic calendar.
+How are students evaluated?	Evaluation follows grading rubrics and assessment guidelines.
+Can I request a makeup exam?	Makeup exams are available under special circumstances.
+Are online exams conducted?	Yes, some exams are conducted online.
+How are grades calculated?	Grades are calculated based on assessments, projects, and exams.
+When is graduation?	Graduation is awarded after completing all academic requirements.
+How do I collect my degree?	Certificates and diplomas are issued through the registrar’s office.
+Is convocation organized?	Yes, convocation ceremonies are held annually.
+Can I get a duplicate certificate?	Yes, duplicate certificates can be requested if needed.
+Are transcripts available?	Official transcripts can be requested through the registrar.
+Mobile are allowed in campus?	Yes, but only allowed to use break times. 
+Mobile are allowed in bon secours?	Yes, but only allowed to use break times. 
+UG final year project?	Ug final year projects are done by students and there is VIVA also conducted to improve students knowledge. 
+Is bon secours college have any dress code?	Yes, there are certain  dress codes to follow
+Can i join bon secours college?	Yes, You can join and build your career.
+Bye	Goodbye! Have a great day.
+See you later	See you soon!
+Take care	Take care! Hope to see you again.
+Thanks	You're welcome! Happy to help.
+Thank you	You're welcome! Happy to help.
